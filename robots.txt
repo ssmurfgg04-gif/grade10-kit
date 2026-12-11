@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://grade10help.co.ke/sitemap.xml
