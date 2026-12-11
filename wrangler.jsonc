@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "grade10help",
+  "compatibility_date": "2026-12-08",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    { "pattern": "grade10help.co.ke", "custom_domain": true },
+    { "pattern": "www.grade10help.co.ke", "custom_domain": true }
+  ]
+}

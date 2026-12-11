@@ -4,6 +4,11 @@
   "private": true,
   "description": "Grade 10 placement help for Kenyan parents. Static site, no build step.",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
   }
 }
